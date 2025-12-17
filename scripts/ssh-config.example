@@ -1,0 +1,20 @@
+# Configuração SSH para Múltiplas Empresas
+# Adicione este conteúdo ao seu ~/.ssh/config
+
+# Empresa 1 - Bitbucket
+Host bitbucket-empresa1
+    HostName bitbucket.org
+    User git
+    IdentityFile ~/.ssh/id_rsa_empresa1
+    IdentitiesOnly yes
+
+# Empresa 2 - GitHub
+Host github-empresa2
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_rsa_empresa2
+    IdentitiesOnly yes
+
+# Uso:
+# git remote add bitbucket git@bitbucket-empresa1:empresa/repo.git
+# git remote add github git@github-empresa2:empresa/repo.git
